@@ -1,0 +1,31 @@
+@font-face{font-family:"Neucha";src:url("fonts/Neucha-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Nunito";src:url("fonts/Nunito.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+:root{--paper:#fbf6ec;--sheet:#fffdf7;--ink:#3d3a46;--soft:#6f6a78;--line:#e1d5bd;--rose:#e58fa0;--sky:#8fb8e0;--sun:#f2c76b;--sage:#9dbf9e;--plum:#a38bb8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif}
+a{color:#6a5a8e;text-underline-offset:3px}
+a:hover{color:var(--rose)}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;gap:12px;padding-top:26px}
+header img{width:44px;height:auto}
+header a.brand{font:26px "Neucha",cursive;color:var(--ink);text-decoration:none}
+nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+nav a{color:var(--soft);text-decoration:none}
+nav a[aria-current]{color:var(--ink);border-bottom:2px solid var(--sun)}
+h1{font:44px/1.15 "Neucha",cursive;margin:.4em 0 .2em}
+h2{font:28px/1.2 "Neucha",cursive;margin:1.6em 0 .4em}
+p{margin:.6em 0}
+.lead{font-size:20px;color:var(--soft)}
+.hero{text-align:center;padding:36px 0 10px}
+.hero img{width:170px;height:auto}
+.sheet{background:var(--sheet);border:1.5px solid var(--line);border-radius:14px;padding:6px 24px 18px;margin:22px 0;box-shadow:0 6px 14px rgba(60,50,30,.08)}
+.pill{display:inline-block;background:#fbe3e8;border:1px solid #efc3d0;border-radius:40px;padding:6px 18px;font:20px "Neucha",cursive}
+ul.ticks{list-style:none;padding:0}
+ul.ticks li{padding-left:28px;position:relative;margin:.5em 0}
+ul.ticks li::before{content:"";position:absolute;left:4px;top:.55em;width:11px;height:11px;border-radius:50%;background:var(--sage)}
+.langs{display:flex;gap:10px;margin:18px 0 0}
+.langs a{border:1px solid var(--line);border-radius:20px;padding:2px 14px;text-decoration:none;color:var(--soft);font-size:15px}
+.langs a:target,.langs a.on{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.note{font-size:14px;color:var(--soft)}
+footer{padding:34px 22px 50px;color:var(--soft);font-size:14px;text-align:center}
+.todo{background:#fff3d6;border:1px dashed var(--sun);border-radius:8px;padding:1px 6px}
