@@ -16,7 +16,9 @@ The app's source code is not part of this repository.
 
 ## About this site
 
-- Plain HTML and CSS, no scripts, no cookies, no analytics, no external requests.
+- Plain HTML and CSS, no scripts that run, no cookies, no analytics, no external requests. The only `<script>` tag holds structured data for search engines.
+- Images, the glitter animation and the time-lapse come from the press kit. `assets/share.jpg` is the preview shown when the link is shared.
+- `sitemap.xml` lists the pages; update it when a page is added.
 - Fonts are served from this repository (`fonts/`): Neucha and Nunito, both under the SIL Open Font License 1.1.
 
 ## Contact
