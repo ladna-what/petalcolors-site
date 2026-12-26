@@ -12,7 +12,7 @@ header a.brand{font:26px "Neucha",cursive;color:var(--ink);text-decoration:none}
 nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
 nav a{color:var(--soft);text-decoration:none}
 nav a[aria-current]{color:var(--ink);border-bottom:2px solid var(--sun)}
-h1{font:44px/1.15 "Neucha",cursive;margin:.4em 0 .2em}
+h1{font:clamp(34px,10vw,44px)/1.15 "Neucha",cursive;overflow-wrap:break-word;margin:.4em 0 .2em}
 h2{font:28px/1.2 "Neucha",cursive;margin:1.6em 0 .4em}
 p{margin:.6em 0}
 .lead{font-size:20px;color:var(--soft)}
@@ -78,6 +78,7 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--wine);outline-offset
 .split.flip{grid-template-columns:1.15fr 1fr}
 .flip>:first-child{order:2}
 .glitter{width:100%;max-width:400px;margin:0 auto;transform:rotate(-1.5deg)}
+.free-page .page{display:block;width:100%;max-width:340px;margin:0 auto;transform:rotate(1.5deg)}
 .phone{width:100%;max-width:320px;margin:0 auto;border:9px solid #2b2933;border-radius:40px;overflow:hidden;box-shadow:0 14px 32px rgba(60,50,30,.2)}
 .phone video{display:block;width:100%;height:auto;background:var(--paper)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px);margin-top:32px}
@@ -104,4 +105,6 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--wine);outline-offset
  .gallery img:first-child{grid-column:1/-1}
  .grownups dl{grid-template-columns:1fr}
 }
-@media (max-width:480px){nav a[href="index.html"]{display:none}}
+.lang{border-left:1.5px solid var(--line);padding-left:18px}
+header a.brand,nav a{white-space:nowrap}
+@media (max-width:480px){nav a.home-link{display:none}header{flex-wrap:wrap;gap:8px 12px}nav{gap:14px}.lang{padding-left:14px}}
