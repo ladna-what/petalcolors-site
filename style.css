@@ -1,6 +1,6 @@
-@font-face{font-family:"Neucha";src:url("fonts/Neucha-Regular.ttf") format("truetype");font-display:swap}
-@font-face{font-family:"Nunito";src:url("fonts/Nunito.ttf") format("truetype");font-weight:200 1000;font-display:swap}
-:root{--paper:#fbf6ec;--sheet:#fffdf7;--ink:#3d3a46;--soft:#6f6a78;--line:#e1d5bd;--rose:#e58fa0;--sky:#8fb8e0;--sun:#f2c76b;--sage:#9dbf9e;--plum:#a38bb8}
+@font-face{font-family:"Neucha";src:url("fonts/Neucha-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Nunito";src:url("fonts/Nunito.woff2") format("woff2");font-weight:200 1000;font-display:swap}
+:root{--paper:#fbf6ec;--sheet:#fffdf7;--ink:#3d3a46;--soft:#6f6a78;--line:#e1d5bd;--rose:#e58fa0;--sky:#8fb8e0;--sun:#f2c76b;--sage:#9dbf9e;--plum:#a38bb8;--wine:#a33a52}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif}
 a{color:#6a5a8e;text-underline-offset:3px}
@@ -12,14 +12,11 @@ header a.brand{font:26px "Neucha",cursive;color:var(--ink);text-decoration:none}
 nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
 nav a{color:var(--soft);text-decoration:none}
 nav a[aria-current]{color:var(--ink);border-bottom:2px solid var(--sun)}
-h1{font:44px/1.15 "Neucha",cursive;margin:.4em 0 .2em}
+h1{font:clamp(34px,10vw,44px)/1.15 "Neucha",cursive;overflow-wrap:break-word;margin:.4em 0 .2em}
 h2{font:28px/1.2 "Neucha",cursive;margin:1.6em 0 .4em}
 p{margin:.6em 0}
 .lead{font-size:20px;color:var(--soft)}
-.hero{text-align:center;padding:36px 0 10px}
-.hero img{width:170px;height:auto}
 .sheet{background:var(--sheet);border:1.5px solid var(--line);border-radius:14px;padding:6px 24px 18px;margin:22px 0;box-shadow:0 6px 14px rgba(60,50,30,.08)}
-.pill{display:inline-block;background:#fbe3e8;border:1px solid #efc3d0;border-radius:40px;padding:6px 18px;font:20px "Neucha",cursive}
 ul.ticks{list-style:none;padding:0}
 ul.ticks li{padding-left:28px;position:relative;margin:.5em 0}
 ul.ticks li::before{content:"";position:absolute;left:4px;top:.55em;width:11px;height:11px;border-radius:50%;background:var(--sage)}
@@ -29,3 +26,85 @@ ul.ticks li::before{content:"";position:absolute;left:4px;top:.55em;width:11px;h
 .note{font-size:14px;color:var(--soft)}
 footer{padding:34px 22px 50px;color:var(--soft);font-size:14px;text-align:center}
 .todo{background:#fff3d6;border:1px dashed var(--sun);border-radius:8px;padding:1px 6px}
+
+/* Home page */
+a:focus-visible,video:focus-visible{outline:3px solid var(--wine);outline-offset:4px;border-radius:6px}
+.home header,.home main{max-width:1080px}
+.home{overflow-x:hidden;background:
+ radial-gradient(38rem 30rem at 100% 4rem,rgba(229,143,160,.22),transparent 70%),
+ radial-gradient(34rem 30rem at -6rem 44rem,rgba(242,199,107,.24),transparent 70%),
+ radial-gradient(40rem 34rem at 108% 92rem,rgba(143,184,224,.22),transparent 70%),
+ radial-gradient(38rem 34rem at -8rem 150rem,rgba(157,191,158,.24),transparent 70%),
+ radial-gradient(38rem 34rem at 106% 215rem,rgba(163,139,184,.2),transparent 70%),var(--paper)}
+.home section{margin:clamp(72px,10vw,120px) 0}
+.home h1{font-size:clamp(42px,6.2vw,72px);line-height:1.05;margin:0 0 .35em;text-wrap:balance}
+.home h1 em{font-style:normal;color:var(--wine)}
+.home h2{font-size:clamp(32px,4vw,44px);line-height:1.12;margin:0 0 .4em;text-wrap:balance}
+.home section>p,.split p,.hero p{max-width:34em}
+.button{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;border-radius:14px;padding:13px 28px 14px;font-size:19px;font-weight:700;box-shadow:0 6px 14px rgba(120,40,60,.22);transition:background .2s}
+.button:hover{background:#87293f;color:#fff}
+.home .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center;margin:clamp(28px,4vw,48px) 0 0}
+.hero .lead{margin-bottom:1.3em}
+
+/* A page is an outline with its painted copy on top; the paint spreads from touch points */
+.page{position:relative;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 12px 28px rgba(60,50,30,.16)}
+.page img{display:block;width:100%;height:auto}
+.page .paint{position:absolute;inset:0;height:100%}
+.pad{position:relative;max-width:410px;width:100%;margin:0 auto;padding-top:14px;transform:rotate(2deg)}
+.pad::before{content:"";position:absolute;z-index:1;top:0;left:5%;right:5%;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Crect x='11' y='2' width='8' height='25' rx='4' fill='none' stroke='%238d8791' stroke-width='2.4'/%3E%3C/svg%3E") round}
+@property --a{syntax:"<percentage>";inherits:false;initial-value:150%}
+@property --b{syntax:"<percentage>";inherits:false;initial-value:150%}
+@property --c{syntax:"<percentage>";inherits:false;initial-value:150%}
+.paint{-webkit-mask-image:radial-gradient(circle at 48% 58%,#000 var(--a),transparent calc(var(--a) + 9%)),radial-gradient(circle at 12% 12%,#000 var(--b),transparent calc(var(--b) + 9%)),radial-gradient(circle at 92% 88%,#000 var(--c),transparent calc(var(--c) + 9%));mask-image:radial-gradient(circle at 48% 58%,#000 var(--a),transparent calc(var(--a) + 9%)),radial-gradient(circle at 12% 12%,#000 var(--b),transparent calc(var(--b) + 9%)),radial-gradient(circle at 92% 88%,#000 var(--c),transparent calc(var(--c) + 9%))}
+@keyframes spread{
+ 0%{--a:-9%;--b:-9%;--c:-9%}
+ 40%{--a:24%;--b:-9%;--c:-9%}
+ 70%{--a:32%;--b:46%;--c:-9%}
+ 100%{--a:110%;--b:110%;--c:110%}
+}
+.ages .paint{--a:28%;--b:-9%;--c:46%}
+@media (prefers-reduced-motion:no-preference){
+ .pad-hero .paint{animation:spread 5.5s .7s ease-in-out both}
+ @supports (animation-timeline:view()){
+  .ages .paint{animation:spread linear both;animation-timeline:view();animation-range:entry 35% cover 58%}
+ }
+}
+
+.ages{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,36px);margin-top:36px}
+.ages figure{margin:0}
+.ages figcaption{margin-top:16px;color:var(--soft);line-height:1.45}
+.ages b{display:block;font:26px/1.2 "Neucha",cursive;color:var(--ink)}
+.split{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,7vw,96px);align-items:center}
+.split.flip{grid-template-columns:1.15fr 1fr}
+.flip>:first-child{order:2}
+.glitter{width:100%;max-width:400px;margin:0 auto;transform:rotate(-1.5deg)}
+.free-page .page{display:block;width:100%;max-width:340px;margin:0 auto;transform:rotate(1.5deg)}
+.phone{width:100%;max-width:320px;margin:0 auto;border:9px solid #2b2933;border-radius:40px;overflow:hidden;box-shadow:0 14px 32px rgba(60,50,30,.2)}
+.phone video{display:block;width:100%;height:auto;background:var(--paper)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px);margin-top:32px}
+.gallery img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 10px 24px rgba(60,50,30,.14)}
+.print img{display:block;width:100%;height:auto;border-radius:20px}
+.home .grownups{padding:clamp(26px,4vw,48px)}
+.grownups dl{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(28px,5vw,64px);margin:0}
+.grownups dt{font:26px/1.2 "Neucha",cursive}
+.grownups dd{margin:4px 0 0}
+.press a{display:block;border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line);padding:22px 0;text-decoration:none}
+.press-title{display:block;font:clamp(24px,3vw,32px)/1.2 "Neucha",cursive;color:var(--wine)}
+.press a:hover .press-title{text-decoration:underline;text-decoration-thickness:2px}
+.home .closing{text-align:center;margin-bottom:40px}
+.closing img{display:block;width:100%;height:auto;border-radius:20px;margin-bottom:36px}
+.home .closing>p{margin-left:auto;margin-right:auto}
+@media (max-width:760px){
+ .home .hero,.split,.split.flip{grid-template-columns:1fr}
+ .flip>:first-child{order:0}
+ .pad{max-width:330px}
+ .glitter{max-width:320px}
+ .phone{max-width:270px}
+ .ages{grid-template-columns:1fr;gap:40px;max-width:340px;margin-left:auto;margin-right:auto}
+ .gallery{grid-template-columns:1fr 1fr}
+ .gallery img:first-child{grid-column:1/-1}
+ .grownups dl{grid-template-columns:1fr}
+}
+.lang{border-left:1.5px solid var(--line);padding-left:18px}
+header a.brand,nav a{white-space:nowrap}
+@media (max-width:480px){nav a.home-link{display:none}header{flex-wrap:wrap;gap:8px 12px}nav{gap:14px}.lang{padding-left:14px}}

@@ -7,6 +7,7 @@ This repository holds the public website of **Petal Colors**, a watercolor color
 | `index.html` | Home page |
 | `privacy.html` | Privacy policy |
 | `support.html` | Help and contact |
+| `ru/` | The same three pages in Russian |
 
 ## About the app
 
@@ -16,7 +17,11 @@ The app's source code is not part of this repository.
 
 ## About this site
 
-- Plain HTML and CSS, no scripts, no cookies, no analytics, no external requests.
+- Plain HTML and CSS, no scripts that run, no cookies, no analytics, no external requests. The only `<script>` tag holds structured data for search engines.
+- Images, the glitter animation and the time-lapse come from the press kit. `assets/share.jpg` is the preview shown when the link is shared.
+- Every change to an English page needs the same change in `ru/`.
+- `googleb1c19d86bdbec0b3.html` proves site ownership to Google Search Console. Do not delete it.
+- `sitemap.xml` lists the pages; update it when a page is added.
 - Fonts are served from this repository (`fonts/`): Neucha and Nunito, both under the SIL Open Font License 1.1.
 
 ## Contact
