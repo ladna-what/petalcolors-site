@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ladna-what.github.io/petalcolors-site/</loc></url>
-  <url><loc>https://ladna-what.github.io/petalcolors-site/support.html</loc></url>
-  <url><loc>https://ladna-what.github.io/petalcolors-site/privacy.html</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/es/</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/pt-br/</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/fr/</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/de/</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/it/</loc></url>
   <url><loc>https://ladna-what.github.io/petalcolors-site/ru/</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/support.html</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/es/support.html</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/pt-br/support.html</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/fr/support.html</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/de/support.html</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/it/support.html</loc></url>
   <url><loc>https://ladna-what.github.io/petalcolors-site/ru/support.html</loc></url>
+  <url><loc>https://ladna-what.github.io/petalcolors-site/privacy.html</loc></url>
   <url><loc>https://ladna-what.github.io/petalcolors-site/ru/privacy.html</loc></url>
 </urlset>

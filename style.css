@@ -105,6 +105,16 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--wine);outline-offset
  .gallery img:first-child{grid-column:1/-1}
  .grownups dl{grid-template-columns:1fr}
 }
-.lang{border-left:1.5px solid var(--line);padding-left:18px}
+.lang{position:relative;border-left:1.5px solid var(--line);padding-left:18px}
+.lang summary{cursor:pointer;color:var(--soft)}
+.lang summary:focus-visible{outline:3px solid var(--wine);outline-offset:4px;border-radius:6px}
+.lang div{position:absolute;z-index:5;right:0;top:calc(100% + 8px);display:grid;background:var(--sheet);border:1.5px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 10px 24px rgba(60,50,30,.16)}
+.lang div a{padding:8px 16px;border-radius:8px}
+.lang div a:hover{background:#fbe3e8;color:var(--ink)}
+.lang div a[aria-current]{border:0;font-weight:700}
+/* Neucha has no Portuguese a and o with tilde, so headings there use Nunito */
+:lang(pt-BR) :is(h1,h2,dt,b,.press-title){font-family:"Nunito",system-ui,sans-serif;font-weight:800;letter-spacing:-.01em}
+:lang(pt-BR) h1{font-size:clamp(34px,5vw,58px)}
+:lang(pt-BR) h2{font-size:clamp(26px,3.3vw,36px)}
 header a.brand,nav a{white-space:nowrap}
 @media (max-width:480px){nav a.home-link{display:none}header{flex-wrap:wrap;gap:8px 12px}nav{gap:14px}.lang{padding-left:14px}}
